@@ -1,5 +1,21 @@
 [
   {
+    "generated_at": "2026-12-04T01:50:14.715Z",
+    "generated_at_kst": "2026년 12월 4일 10시 50분 14초",
+    "path": "data/backups/snapshots/2026-12-04T01-50-14-715Z.json",
+    "counts": {
+      "time_rounds": 16,
+      "time_applications": 14,
+      "school_rounds": 41,
+      "schools": 96,
+      "school_applications": 141,
+      "ensemble_rounds": 112,
+      "song_applications": 225,
+      "session_applications": 650,
+      "manual_entries": 2
+    }
+  },
+  {
     "generated_at": "2026-12-03T00:54:46.536Z",
     "generated_at_kst": "2026년 12월 3일 9시 54분 46초",
     "path": "data/backups/snapshots/2026-12-03T00-54-46-536Z.json",
@@ -211,54 +227,6 @@
     "generated_at": "2026-11-27T08:56:42.267Z",
     "generated_at_kst": "2026년 11월 27일 17시 56분 42초",
     "path": "data/backups/snapshots/2026-11-27T08-56-42-267Z.json",
-    "counts": {
-      "time_rounds": 16,
-      "time_applications": 14,
-      "school_rounds": 41,
-      "schools": 96,
-      "school_applications": 141,
-      "ensemble_rounds": 112,
-      "song_applications": 225,
-      "session_applications": 650,
-      "manual_entries": 2
-    }
-  },
-  {
-    "generated_at": "2026-11-27T00:23:09.128Z",
-    "generated_at_kst": "2026년 11월 27일 9시 23분 09초",
-    "path": "data/backups/snapshots/2026-11-27T00-23-09-128Z.json",
-    "counts": {
-      "time_rounds": 16,
-      "time_applications": 14,
-      "school_rounds": 41,
-      "schools": 96,
-      "school_applications": 141,
-      "ensemble_rounds": 112,
-      "song_applications": 225,
-      "session_applications": 650,
-      "manual_entries": 2
-    }
-  },
-  {
-    "generated_at": "2026-11-26T15:37:05.573Z",
-    "generated_at_kst": "2026년 11월 27일 24시 37분 05초",
-    "path": "data/backups/snapshots/2026-11-26T15-37-05-573Z.json",
-    "counts": {
-      "time_rounds": 16,
-      "time_applications": 14,
-      "school_rounds": 41,
-      "schools": 96,
-      "school_applications": 141,
-      "ensemble_rounds": 112,
-      "song_applications": 225,
-      "session_applications": 650,
-      "manual_entries": 2
-    }
-  },
-  {
-    "generated_at": "2026-11-26T05:18:45.992Z",
-    "generated_at_kst": "2026년 11월 26일 14시 18분 45초",
-    "path": "data/backups/snapshots/2026-11-26T05-18-45-992Z.json",
     "counts": {
       "time_rounds": 16,
       "time_applications": 14,
