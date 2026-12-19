@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T20:05:07.794Z",
-  "generated_at_kst": "2026년 12월 20일 5시 05분 07초",
+  "generated_at": "2026-12-19T23:18:49.692Z",
+  "generated_at_kst": "2026년 12월 20일 8시 18분 49초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
