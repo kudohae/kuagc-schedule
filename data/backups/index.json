@@ -1,5 +1,21 @@
 [
   {
+    "generated_at": "2026-12-20T22:43:44.107Z",
+    "generated_at_kst": "2026년 12월 21일 7시 43분 44초",
+    "path": "data/backups/snapshots/2026-12-20T22-43-44-107Z.json",
+    "counts": {
+      "time_rounds": 16,
+      "time_applications": 14,
+      "school_rounds": 44,
+      "schools": 100,
+      "school_applications": 144,
+      "ensemble_rounds": 112,
+      "song_applications": 225,
+      "session_applications": 650,
+      "manual_entries": 2
+    }
+  },
+  {
     "generated_at": "2026-12-20T19:29:06.632Z",
     "generated_at_kst": "2026년 12월 21일 4시 29분 06초",
     "path": "data/backups/snapshots/2026-12-20T19-29-06-632Z.json",
