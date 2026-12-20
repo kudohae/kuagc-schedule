@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T18:16:07.389Z",
-  "generated_at_kst": "2026년 12월 14일 3시 16분 07초",
+  "generated_at": "2026-12-20T19:29:06.632Z",
+  "generated_at_kst": "2026년 12월 21일 4시 29분 06초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
     "time_rounds": 16,
     "time_applications": 14,
-    "school_rounds": 41,
-    "schools": 96,
-    "school_applications": 141,
+    "school_rounds": 44,
+    "schools": 100,
+    "school_applications": 144,
     "ensemble_rounds": 112,
     "song_applications": 225,
     "session_applications": 650,
@@ -17,7 +17,7 @@
   },
   "latest_timestamps": {
     "time_application": "2026-09-26T09:02:44.361343+00:00",
-    "school_application": "2026-09-17T01:13:57.071625+00:00",
+    "school_application": "2026-12-20T07:25:38.010424+00:00",
     "song_application": "2026-09-20T05:45:00.61606+00:00",
     "session_application": "2026-09-20T08:05:48.197921+00:00",
     "manual_entry": ""
@@ -1941,6 +1941,69 @@
         ],
         [
           "2026년 9월 17일 18시 00분 00초 '2학기 1차 스쿨 신청' 마감",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 20일 16시 17분 15초 '겨울학기 1차 스쿨 신청' 시작",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 20일 16시 20분 43초",
+          "임혁진",
+          "12345678910",
+          "기타입문 1반",
+          "—"
+        ],
+        [
+          "(마감 일시 미기록) '겨울학기 1차 스쿨 신청' 마감",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 20일 16시 21분 55초 '겨울학기 1차 스쿨 신청' 시작",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 20일 16시 24분 20초",
+          "테스트",
+          "12345678910",
+          "기타입문반",
+          "기타중급반"
+        ],
+        [
+          "2026년 12월 20일 16시 25분 38초",
+          "조효인",
+          "2026250322",
+          "기타중급반",
+          "기타입문반"
+        ],
+        [
+          "2026년 12월 21일 16시 24분 00초 '겨울학기 1차 스쿨 신청' 마감",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 20일 16시 45분 54초 '겨울학기 1차 스쿨 신청' 시작",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "(마감 일시 미기록) '겨울학기 1차 스쿨 신청' 마감",
           "",
           "",
           "",
@@ -21019,6 +21082,194 @@
           "close_at": "2026-09-17T09:00:00+00:00",
           "created_at": "2026-09-15T06:06:35.834137+00:00",
           "name": "2학기 1차 스쿨 신청",
+          "prioritize_returning": false
+        }
+      },
+      {
+        "id": 57,
+        "name": "겨울학기 1차 스쿨 신청",
+        "status": "closed",
+        "created_at": "2026-12-20T07:17:15.118278+00:00",
+        "open_at": "",
+        "close_at": "",
+        "prioritize_returning": false,
+        "schools": [
+          {
+            "id": 138,
+            "name": "기타입문 1반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 138,
+              "name": "기타입문 1반",
+              "round_id": 57
+            }
+          }
+        ],
+        "applications": [
+          {
+            "id": 427,
+            "created_at": "2026-12-20T07:20:43.827037+00:00",
+            "applicant_name": "임혁진",
+            "student_id": "12345678910",
+            "pref1_school": "기타입문 1반",
+            "pref2_school": "—",
+            "assigned_school": "기타입문 1반",
+            "status": "assigned",
+            "is_returning": false,
+            "raw": {
+              "id": 427,
+              "school_id": null,
+              "applicant_name": "임혁진",
+              "student_id": "12345678910",
+              "status": "assigned",
+              "created_at": "2026-12-20T07:20:43.827037+00:00",
+              "round_id": 57,
+              "pref1_school_id": 138,
+              "pref2_school_id": null,
+              "assigned_school_id": 138,
+              "is_returning": false
+            }
+          }
+        ],
+        "raw": {
+          "id": 57,
+          "status": "closed",
+          "open_at": null,
+          "close_at": null,
+          "created_at": "2026-12-20T07:17:15.118278+00:00",
+          "name": "겨울학기 1차 스쿨 신청",
+          "prioritize_returning": false
+        }
+      },
+      {
+        "id": 58,
+        "name": "겨울학기 1차 스쿨 신청",
+        "status": "closed",
+        "created_at": "2026-12-20T07:21:55.888761+00:00",
+        "open_at": "",
+        "close_at": "2026-12-21T07:24:00+00:00",
+        "prioritize_returning": false,
+        "schools": [
+          {
+            "id": 141,
+            "name": "기타입문반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 141,
+              "name": "기타입문반",
+              "round_id": 58
+            }
+          },
+          {
+            "id": 142,
+            "name": "기타중급반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 142,
+              "name": "기타중급반",
+              "round_id": 58
+            }
+          },
+          {
+            "id": 143,
+            "name": "기타핑스반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 143,
+              "name": "기타핑스반",
+              "round_id": 58
+            }
+          }
+        ],
+        "applications": [
+          {
+            "id": 428,
+            "created_at": "2026-12-20T07:24:20.40449+00:00",
+            "applicant_name": "테스트",
+            "student_id": "12345678910",
+            "pref1_school": "기타입문반",
+            "pref2_school": "기타중급반",
+            "assigned_school": "기타입문반",
+            "status": "assigned",
+            "is_returning": false,
+            "raw": {
+              "id": 428,
+              "school_id": null,
+              "applicant_name": "테스트",
+              "student_id": "12345678910",
+              "status": "assigned",
+              "created_at": "2026-12-20T07:24:20.40449+00:00",
+              "round_id": 58,
+              "pref1_school_id": 141,
+              "pref2_school_id": 142,
+              "assigned_school_id": 141,
+              "is_returning": false
+            }
+          },
+          {
+            "id": 429,
+            "created_at": "2026-12-20T07:25:38.010424+00:00",
+            "applicant_name": "조효인",
+            "student_id": "2026250322",
+            "pref1_school": "기타중급반",
+            "pref2_school": "기타입문반",
+            "assigned_school": "기타중급반",
+            "status": "assigned",
+            "is_returning": false,
+            "raw": {
+              "id": 429,
+              "school_id": null,
+              "applicant_name": "조효인",
+              "student_id": "2026250322",
+              "status": "assigned",
+              "created_at": "2026-12-20T07:25:38.010424+00:00",
+              "round_id": 58,
+              "pref1_school_id": 142,
+              "pref2_school_id": 141,
+              "assigned_school_id": 142,
+              "is_returning": false
+            }
+          }
+        ],
+        "raw": {
+          "id": 58,
+          "status": "closed",
+          "open_at": null,
+          "close_at": "2026-12-21T07:24:00+00:00",
+          "created_at": "2026-12-20T07:21:55.888761+00:00",
+          "name": "겨울학기 1차 스쿨 신청",
+          "prioritize_returning": false
+        }
+      },
+      {
+        "id": 59,
+        "name": "겨울학기 1차 스쿨 신청",
+        "status": "draft",
+        "created_at": "2026-12-20T07:45:54.030124+00:00",
+        "open_at": "",
+        "close_at": "",
+        "prioritize_returning": false,
+        "schools": [],
+        "applications": [],
+        "raw": {
+          "id": 59,
+          "status": "draft",
+          "open_at": null,
+          "close_at": null,
+          "created_at": "2026-12-20T07:45:54.030124+00:00",
+          "name": "겨울학기 1차 스쿨 신청",
           "prioritize_returning": false
         }
       }
