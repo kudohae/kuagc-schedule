@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:43:15.045Z",
-  "generated_at_kst": "2026년 12월 22일 3시 43분 15초",
+  "generated_at": "2026-12-22T01:13:30.742Z",
+  "generated_at_kst": "2026년 12월 22일 10시 13분 30초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
     "time_rounds": 16,
     "time_applications": 14,
     "school_rounds": 44,
-    "schools": 100,
+    "schools": 105,
     "school_applications": 144,
     "ensemble_rounds": 112,
     "song_applications": 225,
@@ -2003,7 +2003,7 @@
           ""
         ],
         [
-          "(마감 일시 미기록) '겨울학기 1차 스쿨 신청' 마감",
+          "2026년 12월 23일 13시 00분 00초 '겨울학기 1차 스쿨 신청' 마감",
           "",
           "",
           "",
@@ -21258,16 +21258,82 @@
         "name": "겨울학기 1차 스쿨 신청",
         "status": "draft",
         "created_at": "2026-12-20T07:45:54.030124+00:00",
-        "open_at": "",
-        "close_at": "",
+        "open_at": "2026-12-22T04:00:00+00:00",
+        "close_at": "2026-12-23T04:00:00+00:00",
         "prioritize_returning": false,
-        "schools": [],
+        "schools": [
+          {
+            "id": 144,
+            "name": "기타 입문반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 144,
+              "name": "기타 입문반",
+              "round_id": 59
+            }
+          },
+          {
+            "id": 145,
+            "name": "기타 초급반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 145,
+              "name": "기타 초급반",
+              "round_id": 59
+            }
+          },
+          {
+            "id": 146,
+            "name": "기타 핑스반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 146,
+              "name": "기타 핑스반",
+              "round_id": 59
+            }
+          },
+          {
+            "id": 147,
+            "name": "베이스 입문반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 147,
+              "name": "베이스 입문반",
+              "round_id": 59
+            }
+          },
+          {
+            "id": 148,
+            "name": "드럼 입문반",
+            "teacher_name": "",
+            "capacity": "",
+            "schedule": "—",
+            "description": "",
+            "raw": {
+              "id": 148,
+              "name": "드럼 입문반",
+              "round_id": 59
+            }
+          }
+        ],
         "applications": [],
         "raw": {
           "id": 59,
           "status": "draft",
-          "open_at": null,
-          "close_at": null,
+          "open_at": "2026-12-22T04:00:00+00:00",
+          "close_at": "2026-12-23T04:00:00+00:00",
           "created_at": "2026-12-20T07:45:54.030124+00:00",
           "name": "겨울학기 1차 스쿨 신청",
           "prioritize_returning": false
