@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:35:58.354Z",
-  "generated_at_kst": "2026년 12월 23일 10시 35분 58초",
+  "generated_at": "2026-12-23T08:28:56.910Z",
+  "generated_at_kst": "2026년 12월 23일 17시 28분 56초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
@@ -9,7 +9,7 @@
     "time_applications": 0,
     "school_rounds": 44,
     "schools": 105,
-    "school_applications": 149,
+    "school_applications": 150,
     "ensemble_rounds": 112,
     "song_applications": 225,
     "session_applications": 650,
@@ -17,7 +17,7 @@
   },
   "latest_timestamps": {
     "time_application": "",
-    "school_application": "2026-12-22T05:52:48.055476+00:00",
+    "school_application": "2026-12-23T03:42:32.832501+00:00",
     "song_application": "2026-09-20T05:45:00.61606+00:00",
     "session_application": "2026-09-20T08:05:48.197921+00:00",
     "manual_entry": ""
@@ -1924,6 +1924,13 @@
           "2021160305",
           "베이스 입문반",
           "기타 핑스반"
+        ],
+        [
+          "2026년 12월 23일 12시 42분 32초",
+          "홍서진",
+          "2026171033",
+          "기타 입문반",
+          "드럼 입문반"
         ],
         [
           "2026년 12월 23일 13시 00분 00초 '겨울학기 1차 스쿨 신청' 마감",
@@ -20772,7 +20779,7 @@
       {
         "id": 59,
         "name": "겨울학기 1차 스쿨 신청",
-        "status": "open",
+        "status": "closed",
         "created_at": "2026-12-20T07:45:54.030124+00:00",
         "open_at": "2026-12-22T04:00:00+00:00",
         "close_at": "2026-12-23T04:00:00+00:00",
@@ -20964,11 +20971,35 @@
               "assigned_school_id": 147,
               "is_returning": false
             }
+          },
+          {
+            "id": 437,
+            "created_at": "2026-12-23T03:42:32.832501+00:00",
+            "applicant_name": "홍서진",
+            "student_id": "2026171033",
+            "pref1_school": "기타 입문반",
+            "pref2_school": "드럼 입문반",
+            "assigned_school": "기타 입문반",
+            "status": "assigned",
+            "is_returning": false,
+            "raw": {
+              "id": 437,
+              "school_id": null,
+              "applicant_name": "홍서진",
+              "student_id": "2026171033",
+              "status": "assigned",
+              "created_at": "2026-12-23T03:42:32.832501+00:00",
+              "round_id": 59,
+              "pref1_school_id": 144,
+              "pref2_school_id": 148,
+              "assigned_school_id": 144,
+              "is_returning": false
+            }
           }
         ],
         "raw": {
           "id": 59,
-          "status": "open",
+          "status": "closed",
           "open_at": "2026-12-22T04:00:00+00:00",
           "close_at": "2026-12-23T04:00:00+00:00",
           "created_at": "2026-12-20T07:45:54.030124+00:00",
