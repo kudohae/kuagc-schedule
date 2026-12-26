@@ -1,5 +1,21 @@
 [
   {
+    "generated_at": "2026-12-26T23:27:05.522Z",
+    "generated_at_kst": "2026년 12월 27일 8시 27분 05초",
+    "path": "data/backups/snapshots/2026-12-26T23-27-05-522Z.json",
+    "counts": {
+      "time_rounds": 18,
+      "time_applications": 0,
+      "school_rounds": 44,
+      "schools": 105,
+      "school_applications": 150,
+      "ensemble_rounds": 112,
+      "song_applications": 225,
+      "session_applications": 650,
+      "manual_entries": 2
+    }
+  },
+  {
     "generated_at": "2026-12-26T19:35:29.268Z",
     "generated_at_kst": "2026년 12월 27일 4시 35분 29초",
     "path": "data/backups/snapshots/2026-12-26T19-35-29-268Z.json",
@@ -435,38 +451,6 @@
     "generated_at": "2026-12-20T02:11:19.149Z",
     "generated_at_kst": "2026년 12월 20일 11시 11분 19초",
     "path": "data/backups/snapshots/2026-12-20T02-11-19-149Z.json",
-    "counts": {
-      "time_rounds": 16,
-      "time_applications": 14,
-      "school_rounds": 41,
-      "schools": 96,
-      "school_applications": 141,
-      "ensemble_rounds": 112,
-      "song_applications": 225,
-      "session_applications": 650,
-      "manual_entries": 2
-    }
-  },
-  {
-    "generated_at": "2026-12-19T23:18:49.692Z",
-    "generated_at_kst": "2026년 12월 20일 8시 18분 49초",
-    "path": "data/backups/snapshots/2026-12-19T23-18-49-692Z.json",
-    "counts": {
-      "time_rounds": 16,
-      "time_applications": 14,
-      "school_rounds": 41,
-      "schools": 96,
-      "school_applications": 141,
-      "ensemble_rounds": 112,
-      "song_applications": 225,
-      "session_applications": 650,
-      "manual_entries": 2
-    }
-  },
-  {
-    "generated_at": "2026-12-19T20:05:07.794Z",
-    "generated_at_kst": "2026년 12월 20일 5시 05분 07초",
-    "path": "data/backups/snapshots/2026-12-19T20-05-07-794Z.json",
     "counts": {
       "time_rounds": 16,
       "time_applications": 14,
