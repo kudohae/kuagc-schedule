@@ -264,6 +264,16 @@ async function autoCloseRound(){
   render();
 }
 
+// ── EASTER EGG ────────────────────────────────────────────────────────
+// 예약 대기 중 모래시계를 3초 안에 두 번 누르면 토스트 표시
+let _lastHourglassTap=-Infinity;
+function onHourglassTap(){
+  const now=performance.now();
+  if(now-_lastHourglassTap>3000){_lastHourglassTap=now;return;}
+  _lastHourglassTap=-Infinity;
+  window.toast(Math.random()<.5?'바보':'메롱');
+}
+
 // ── RENDER ────────────────────────────────────────────────────────────
 function render(){
   if(taCountdownTimer){ clearInterval(taCountdownTimer); taCountdownTimer=null; }
@@ -304,7 +314,7 @@ function render(){
     const targetDate=round.open_at;
     const diff=new Date(targetDate)-serverNow();
     html+=`<div class="apply-status closed">
-      <div class="apply-status-icon">⏳</div>
+      <div class="apply-status-icon" id="ta-hourglass" style="user-select:none;-webkit-user-select:none;touch-action:manipulation">⏳</div>
       <div class="apply-status-texts">
         <div class="apply-status-title">신청 기간이 아닙니다</div>
         <div class="apply-status-sub">${fmtScheduled(targetDate)}에 신청이 열립니다</div>
@@ -313,6 +323,7 @@ function render(){
       </div>
     </div>`;
     contentEl.innerHTML=html;
+    document.getElementById('ta-hourglass').addEventListener('click',onHourglassTap);
     renderList();
     taCountdownTimer=setInterval(()=>{
       const d2=new Date(targetDate)-serverNow();

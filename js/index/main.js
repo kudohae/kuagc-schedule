@@ -1,4 +1,4 @@
-import { initRouter } from '../router.js?v=20260926-timeassign-notice';
+import { initRouter } from '../router.js?v=20261226-hourglass-egg';
 import {
   getConfig, fetchTeams, fetchTeamCategories, fetchTeamKindDefaults, fetchBaseSlots, fetchExceptions, mergeSchedule,
   fetchRequests, createRequest, rejectRequest,
