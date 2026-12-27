@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T02:45:42.196Z",
-  "generated_at_kst": "2026년 12월 27일 11시 45분 42초",
+  "generated_at": "2026-12-27T09:55:38.196Z",
+  "generated_at_kst": "2026년 12월 27일 18시 55분 38초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
@@ -15213,7 +15213,7 @@
         "id": 113,
         "name": "겨울방학 회차",
         "season": "겨울방학",
-        "status": "discarded",
+        "status": "closed",
         "created_at": "2026-12-26T11:55:11.611073+00:00",
         "open_at": "2026-12-26T11:55:11.015+00:00",
         "close_at": "2026-12-27T03:00:00+00:00",
@@ -15221,7 +15221,7 @@
         "raw": {
           "id": 113,
           "season": "겨울방학",
-          "status": "discarded",
+          "status": "closed",
           "open_at": "2026-12-26T11:55:11.015+00:00",
           "close_at": "2026-12-27T03:00:00+00:00",
           "draft_approved": false,
