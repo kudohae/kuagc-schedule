@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T16:20:06.468Z",
-  "generated_at_kst": "2026년 12월 26일 1시 20분 06초",
+  "generated_at": "2027-01-01T20:17:48.578Z",
+  "generated_at_kst": "2027년 1월 2일 5시 17분 48초",
   "source": "Supabase KUAGC Schedule",
   "purpose": "latest readable static backup for kuagc.kro.kr/backups.html",
   "counts": {
-    "time_rounds": 16,
-    "time_applications": 0,
+    "time_rounds": 18,
+    "time_applications": 28,
     "school_rounds": 44,
     "schools": 105,
     "school_applications": 150,
@@ -16,7 +16,7 @@
     "manual_entries": 2
   },
   "latest_timestamps": {
-    "time_application": "",
+    "time_application": "2026-12-28T04:26:20.443427+00:00",
     "school_application": "2026-12-23T03:42:32.832501+00:00",
     "song_application": "2026-09-20T05:45:00.61606+00:00",
     "session_application": "2026-09-20T08:05:48.197921+00:00",
@@ -276,6 +276,262 @@
         ],
         [
           "2026년 9월 26일 22시 30분 00초 회차 마감",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 26일 20시 55분 11초 회차 시작",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 27일 12시 00분 00초 회차 마감",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 26일 22시 02분 45초 회차 시작",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2026년 12월 28일 13시 00분 07초",
+          "15",
+          "아무것도 아니야",
+          "월 17",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 14초",
+          "10",
+          "Ditto+Hype Boy",
+          "목 17",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 15초",
+          "25",
+          "잘 지내",
+          "수 10",
+          "수 11",
+          "수 12"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 16초",
+          "24",
+          "다큐멘터리",
+          "일 21",
+          "일 12",
+          "일 11"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 16초",
+          "28",
+          "찬란",
+          "목 20",
+          "목 19",
+          "목 18"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 17초",
+          "16",
+          "Antifreeze",
+          "목 19",
+          "목 20",
+          "목 21"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 18초",
+          "9",
+          "Why so lonely",
+          "목 20",
+          "화 20",
+          "화 21"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 18초",
+          "27",
+          "새소년",
+          "토 14",
+          "토 11",
+          "토 15"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 18초",
+          "26",
+          "I don't wanna be you anymore",
+          "목 21",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 19초",
+          "29",
+          "생각이나",
+          "토 13",
+          "토 14",
+          "토 15"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 19초",
+          "14",
+          "들키고 싶은 마음에게",
+          "토 14",
+          "토 15",
+          "토 16"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 25초",
+          "17",
+          "Far Away",
+          "목 20",
+          "목 21",
+          "목 19"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 25초",
+          "11",
+          "타상연화(打上花火)",
+          "화 21",
+          "화 20",
+          "화 19"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 26초",
+          "22",
+          "다른 사람 사랑할 준비를 해",
+          "금 19",
+          "금 20",
+          "금 18"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 35초",
+          "6",
+          "Fight! (10th Anniversary)",
+          "토 13",
+          "토 12",
+          "토 14"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 45초",
+          "7",
+          "Fake",
+          "수 16",
+          "목 16",
+          "수 17"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 53초",
+          "21",
+          "시간과 흔적",
+          "수 20",
+          "수 21",
+          "목 19"
+        ],
+        [
+          "2026년 12월 28일 13시 00분 53초",
+          "23",
+          "사랑은 봄비처럼 이별은 겨울비처럼",
+          "토 15",
+          "토 16",
+          "토 17"
+        ],
+        [
+          "2026년 12월 28일 13시 01분 52초",
+          "17",
+          "Far Away",
+          "화 20",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 02분 14초",
+          "17",
+          "Far Away",
+          "화 19",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 02분 46초",
+          "13",
+          "습관",
+          "토 11",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 04분 03초",
+          "20",
+          "Huf",
+          "금 20",
+          "금 21",
+          "토 22"
+        ],
+        [
+          "2026년 12월 28일 13시 06분 02초",
+          "30",
+          "Eyes Closed",
+          "수 19",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 06분 23초",
+          "8",
+          "영원은 그렇듯",
+          "일 20",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 06분 46초",
+          "19",
+          "초록",
+          "일 19",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 07분 23초",
+          "8",
+          "영원은 그렇듯",
+          "일 20",
+          "일 17",
+          "일 18"
+        ],
+        [
+          "2026년 12월 28일 13시 10분 37초",
+          "12",
+          "변해가네",
+          "토 17",
+          "—",
+          "—"
+        ],
+        [
+          "2026년 12월 28일 13시 26분 20초",
+          "3",
+          "Seventh#9",
+          "금 21",
+          "—",
+          "—"
+        ],
+        [
+          "(마감 일시 미기록) 회차 마감",
           "",
           "",
           "",
@@ -15175,6 +15431,857 @@
           "close_at": "2026-09-26T13:30:00+00:00",
           "draft_approved": true,
           "created_at": "2026-09-26T02:29:28.916617+00:00"
+        }
+      },
+      {
+        "id": 113,
+        "name": "겨울방학 회차",
+        "season": "겨울방학",
+        "status": "closed",
+        "created_at": "2026-12-26T11:55:11.611073+00:00",
+        "open_at": "2026-12-26T11:55:11.015+00:00",
+        "close_at": "2026-12-27T03:00:00+00:00",
+        "applications": [],
+        "raw": {
+          "id": 113,
+          "season": "겨울방학",
+          "status": "closed",
+          "open_at": "2026-12-26T11:55:11.015+00:00",
+          "close_at": "2026-12-27T03:00:00+00:00",
+          "draft_approved": false,
+          "created_at": "2026-12-26T11:55:11.611073+00:00"
+        }
+      },
+      {
+        "id": 114,
+        "name": "겨울방학 회차",
+        "season": "겨울방학",
+        "status": "finished",
+        "created_at": "2026-12-26T13:02:45.694657+00:00",
+        "open_at": "2026-12-28T04:00:00+00:00",
+        "close_at": "",
+        "applications": [
+          {
+            "id": 300,
+            "submitted_at": "2026-12-28T04:00:07.848068+00:00",
+            "team_name": "15팀",
+            "team_name_short": "15",
+            "team_info": "아무것도 아니야",
+            "pref1": "월 17",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 300,
+              "round_id": 114,
+              "team_id": 540,
+              "pref1_day": 0,
+              "pref1_hour": 17,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 0,
+              "assigned_hour": 17,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:07.848068+00:00",
+              "teams": {
+                "info": "아무것도 아니야",
+                "name": "15팀"
+              }
+            }
+          },
+          {
+            "id": 301,
+            "submitted_at": "2026-12-28T04:00:14.166477+00:00",
+            "team_name": "10팀",
+            "team_name_short": "10",
+            "team_info": "Ditto+Hype Boy",
+            "pref1": "목 17",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 301,
+              "round_id": 114,
+              "team_id": 535,
+              "pref1_day": 3,
+              "pref1_hour": 17,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 3,
+              "assigned_hour": 17,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:14.166477+00:00",
+              "teams": {
+                "info": "Ditto+Hype Boy",
+                "name": "10팀"
+              }
+            }
+          },
+          {
+            "id": 302,
+            "submitted_at": "2026-12-28T04:00:15.810582+00:00",
+            "team_name": "25팀",
+            "team_name_short": "25",
+            "team_info": "잘 지내",
+            "pref1": "수 10",
+            "pref2": "수 11",
+            "pref3": "수 12",
+            "raw": {
+              "id": 302,
+              "round_id": 114,
+              "team_id": 550,
+              "pref1_day": 2,
+              "pref1_hour": 10,
+              "pref2_day": 2,
+              "pref2_hour": 11,
+              "pref3_day": 2,
+              "pref3_hour": 12,
+              "assigned_day": 2,
+              "assigned_hour": 10,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:15.810582+00:00",
+              "teams": {
+                "info": "잘 지내",
+                "name": "25팀"
+              }
+            }
+          },
+          {
+            "id": 303,
+            "submitted_at": "2026-12-28T04:00:16.227459+00:00",
+            "team_name": "24팀",
+            "team_name_short": "24",
+            "team_info": "다큐멘터리",
+            "pref1": "일 21",
+            "pref2": "일 12",
+            "pref3": "일 11",
+            "raw": {
+              "id": 303,
+              "round_id": 114,
+              "team_id": 549,
+              "pref1_day": 6,
+              "pref1_hour": 21,
+              "pref2_day": 6,
+              "pref2_hour": 12,
+              "pref3_day": 6,
+              "pref3_hour": 11,
+              "assigned_day": 6,
+              "assigned_hour": 21,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:16.227459+00:00",
+              "teams": {
+                "info": "다큐멘터리",
+                "name": "24팀"
+              }
+            }
+          },
+          {
+            "id": 304,
+            "submitted_at": "2026-12-28T04:00:16.94072+00:00",
+            "team_name": "28팀",
+            "team_name_short": "28",
+            "team_info": "찬란",
+            "pref1": "목 20",
+            "pref2": "목 19",
+            "pref3": "목 18",
+            "raw": {
+              "id": 304,
+              "round_id": 114,
+              "team_id": 553,
+              "pref1_day": 3,
+              "pref1_hour": 20,
+              "pref2_day": 3,
+              "pref2_hour": 19,
+              "pref3_day": 3,
+              "pref3_hour": 18,
+              "assigned_day": 3,
+              "assigned_hour": 20,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:16.94072+00:00",
+              "teams": {
+                "info": "찬란",
+                "name": "28팀"
+              }
+            }
+          },
+          {
+            "id": 305,
+            "submitted_at": "2026-12-28T04:00:17.135861+00:00",
+            "team_name": "16팀",
+            "team_name_short": "16",
+            "team_info": "Antifreeze",
+            "pref1": "목 19",
+            "pref2": "목 20",
+            "pref3": "목 21",
+            "raw": {
+              "id": 305,
+              "round_id": 114,
+              "team_id": 541,
+              "pref1_day": 3,
+              "pref1_hour": 19,
+              "pref2_day": 3,
+              "pref2_hour": 20,
+              "pref3_day": 3,
+              "pref3_hour": 21,
+              "assigned_day": 3,
+              "assigned_hour": 19,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:17.135861+00:00",
+              "teams": {
+                "info": "Antifreeze",
+                "name": "16팀"
+              }
+            }
+          },
+          {
+            "id": 306,
+            "submitted_at": "2026-12-28T04:00:18.143991+00:00",
+            "team_name": "9팀",
+            "team_name_short": "9",
+            "team_info": "Why so lonely",
+            "pref1": "목 20",
+            "pref2": "화 20",
+            "pref3": "화 21",
+            "raw": {
+              "id": 306,
+              "round_id": 114,
+              "team_id": 534,
+              "pref1_day": 3,
+              "pref1_hour": 20,
+              "pref2_day": 1,
+              "pref2_hour": 20,
+              "pref3_day": 1,
+              "pref3_hour": 21,
+              "assigned_day": 1,
+              "assigned_hour": 20,
+              "assigned_pref": 2,
+              "submitted_at": "2026-12-28T04:00:18.143991+00:00",
+              "teams": {
+                "info": "Why so lonely",
+                "name": "9팀"
+              }
+            }
+          },
+          {
+            "id": 307,
+            "submitted_at": "2026-12-28T04:00:18.307338+00:00",
+            "team_name": "27팀",
+            "team_name_short": "27",
+            "team_info": "새소년",
+            "pref1": "토 14",
+            "pref2": "토 11",
+            "pref3": "토 15",
+            "raw": {
+              "id": 307,
+              "round_id": 114,
+              "team_id": 552,
+              "pref1_day": 5,
+              "pref1_hour": 14,
+              "pref2_day": 5,
+              "pref2_hour": 11,
+              "pref3_day": 5,
+              "pref3_hour": 15,
+              "assigned_day": 5,
+              "assigned_hour": 14,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:18.307338+00:00",
+              "teams": {
+                "info": "새소년",
+                "name": "27팀"
+              }
+            }
+          },
+          {
+            "id": 308,
+            "submitted_at": "2026-12-28T04:00:18.957766+00:00",
+            "team_name": "26팀",
+            "team_name_short": "26",
+            "team_info": "I don't wanna be you anymore",
+            "pref1": "목 21",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 308,
+              "round_id": 114,
+              "team_id": 551,
+              "pref1_day": 3,
+              "pref1_hour": 21,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 3,
+              "assigned_hour": 21,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:18.957766+00:00",
+              "teams": {
+                "info": "I don't wanna be you anymore",
+                "name": "26팀"
+              }
+            }
+          },
+          {
+            "id": 309,
+            "submitted_at": "2026-12-28T04:00:19.56328+00:00",
+            "team_name": "29팀",
+            "team_name_short": "29",
+            "team_info": "생각이나",
+            "pref1": "토 13",
+            "pref2": "토 14",
+            "pref3": "토 15",
+            "raw": {
+              "id": 309,
+              "round_id": 114,
+              "team_id": 554,
+              "pref1_day": 5,
+              "pref1_hour": 13,
+              "pref2_day": 5,
+              "pref2_hour": 14,
+              "pref3_day": 5,
+              "pref3_hour": 15,
+              "assigned_day": 5,
+              "assigned_hour": 13,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:19.56328+00:00",
+              "teams": {
+                "info": "생각이나",
+                "name": "29팀"
+              }
+            }
+          },
+          {
+            "id": 310,
+            "submitted_at": "2026-12-28T04:00:19.892276+00:00",
+            "team_name": "14팀",
+            "team_name_short": "14",
+            "team_info": "들키고 싶은 마음에게",
+            "pref1": "토 14",
+            "pref2": "토 15",
+            "pref3": "토 16",
+            "raw": {
+              "id": 310,
+              "round_id": 114,
+              "team_id": 539,
+              "pref1_day": 5,
+              "pref1_hour": 14,
+              "pref2_day": 5,
+              "pref2_hour": 15,
+              "pref3_day": 5,
+              "pref3_hour": 16,
+              "assigned_day": 5,
+              "assigned_hour": 15,
+              "assigned_pref": 2,
+              "submitted_at": "2026-12-28T04:00:19.892276+00:00",
+              "teams": {
+                "info": "들키고 싶은 마음에게",
+                "name": "14팀"
+              }
+            }
+          },
+          {
+            "id": 311,
+            "submitted_at": "2026-12-28T04:00:25.038501+00:00",
+            "team_name": "17팀",
+            "team_name_short": "17",
+            "team_info": "Far Away",
+            "pref1": "목 20",
+            "pref2": "목 21",
+            "pref3": "목 19",
+            "raw": {
+              "id": 311,
+              "round_id": 114,
+              "team_id": 542,
+              "pref1_day": 3,
+              "pref1_hour": 20,
+              "pref2_day": 3,
+              "pref2_hour": 21,
+              "pref3_day": 3,
+              "pref3_hour": 19,
+              "assigned_day": null,
+              "assigned_hour": null,
+              "assigned_pref": null,
+              "submitted_at": "2026-12-28T04:00:25.038501+00:00",
+              "teams": {
+                "info": "Far Away",
+                "name": "17팀"
+              }
+            }
+          },
+          {
+            "id": 312,
+            "submitted_at": "2026-12-28T04:00:25.577742+00:00",
+            "team_name": "11팀",
+            "team_name_short": "11",
+            "team_info": "타상연화(打上花火)",
+            "pref1": "화 21",
+            "pref2": "화 20",
+            "pref3": "화 19",
+            "raw": {
+              "id": 312,
+              "round_id": 114,
+              "team_id": 536,
+              "pref1_day": 1,
+              "pref1_hour": 21,
+              "pref2_day": 1,
+              "pref2_hour": 20,
+              "pref3_day": 1,
+              "pref3_hour": 19,
+              "assigned_day": 1,
+              "assigned_hour": 21,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:25.577742+00:00",
+              "teams": {
+                "info": "타상연화(打上花火)",
+                "name": "11팀"
+              }
+            }
+          },
+          {
+            "id": 313,
+            "submitted_at": "2026-12-28T04:00:26.944566+00:00",
+            "team_name": "22팀",
+            "team_name_short": "22",
+            "team_info": "다른 사람 사랑할 준비를 해",
+            "pref1": "금 19",
+            "pref2": "금 20",
+            "pref3": "금 18",
+            "raw": {
+              "id": 313,
+              "round_id": 114,
+              "team_id": 547,
+              "pref1_day": 4,
+              "pref1_hour": 19,
+              "pref2_day": 4,
+              "pref2_hour": 20,
+              "pref3_day": 4,
+              "pref3_hour": 18,
+              "assigned_day": 4,
+              "assigned_hour": 19,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:26.944566+00:00",
+              "teams": {
+                "info": "다른 사람 사랑할 준비를 해",
+                "name": "22팀"
+              }
+            }
+          },
+          {
+            "id": 314,
+            "submitted_at": "2026-12-28T04:00:35.061105+00:00",
+            "team_name": "6팀",
+            "team_name_short": "6",
+            "team_info": "Fight! (10th Anniversary)",
+            "pref1": "토 13",
+            "pref2": "토 12",
+            "pref3": "토 14",
+            "raw": {
+              "id": 314,
+              "round_id": 114,
+              "team_id": 531,
+              "pref1_day": 5,
+              "pref1_hour": 13,
+              "pref2_day": 5,
+              "pref2_hour": 12,
+              "pref3_day": 5,
+              "pref3_hour": 14,
+              "assigned_day": 5,
+              "assigned_hour": 12,
+              "assigned_pref": 2,
+              "submitted_at": "2026-12-28T04:00:35.061105+00:00",
+              "teams": {
+                "info": "Fight! (10th Anniversary)",
+                "name": "6팀"
+              }
+            }
+          },
+          {
+            "id": 315,
+            "submitted_at": "2026-12-28T04:00:45.332471+00:00",
+            "team_name": "7팀",
+            "team_name_short": "7",
+            "team_info": "Fake",
+            "pref1": "수 16",
+            "pref2": "목 16",
+            "pref3": "수 17",
+            "raw": {
+              "id": 315,
+              "round_id": 114,
+              "team_id": 532,
+              "pref1_day": 2,
+              "pref1_hour": 16,
+              "pref2_day": 3,
+              "pref2_hour": 16,
+              "pref3_day": 2,
+              "pref3_hour": 17,
+              "assigned_day": 2,
+              "assigned_hour": 16,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:45.332471+00:00",
+              "teams": {
+                "info": "Fake",
+                "name": "7팀"
+              }
+            }
+          },
+          {
+            "id": 316,
+            "submitted_at": "2026-12-28T04:00:53.456389+00:00",
+            "team_name": "21팀",
+            "team_name_short": "21",
+            "team_info": "시간과 흔적",
+            "pref1": "수 20",
+            "pref2": "수 21",
+            "pref3": "목 19",
+            "raw": {
+              "id": 316,
+              "round_id": 114,
+              "team_id": 546,
+              "pref1_day": 2,
+              "pref1_hour": 20,
+              "pref2_day": 2,
+              "pref2_hour": 21,
+              "pref3_day": 3,
+              "pref3_hour": 19,
+              "assigned_day": 2,
+              "assigned_hour": 20,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:00:53.456389+00:00",
+              "teams": {
+                "info": "시간과 흔적",
+                "name": "21팀"
+              }
+            }
+          },
+          {
+            "id": 317,
+            "submitted_at": "2026-12-28T04:00:53.98698+00:00",
+            "team_name": "23팀",
+            "team_name_short": "23",
+            "team_info": "사랑은 봄비처럼 이별은 겨울비처럼",
+            "pref1": "토 15",
+            "pref2": "토 16",
+            "pref3": "토 17",
+            "raw": {
+              "id": 317,
+              "round_id": 114,
+              "team_id": 548,
+              "pref1_day": 5,
+              "pref1_hour": 15,
+              "pref2_day": 5,
+              "pref2_hour": 16,
+              "pref3_day": 5,
+              "pref3_hour": 17,
+              "assigned_day": 5,
+              "assigned_hour": 16,
+              "assigned_pref": 2,
+              "submitted_at": "2026-12-28T04:00:53.98698+00:00",
+              "teams": {
+                "info": "사랑은 봄비처럼 이별은 겨울비처럼",
+                "name": "23팀"
+              }
+            }
+          },
+          {
+            "id": 318,
+            "submitted_at": "2026-12-28T04:01:52.786282+00:00",
+            "team_name": "17팀",
+            "team_name_short": "17",
+            "team_info": "Far Away",
+            "pref1": "화 20",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 318,
+              "round_id": 114,
+              "team_id": 542,
+              "pref1_day": 1,
+              "pref1_hour": 20,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": null,
+              "assigned_hour": null,
+              "assigned_pref": null,
+              "submitted_at": "2026-12-28T04:01:52.786282+00:00",
+              "teams": {
+                "info": "Far Away",
+                "name": "17팀"
+              }
+            }
+          },
+          {
+            "id": 319,
+            "submitted_at": "2026-12-28T04:02:14.976262+00:00",
+            "team_name": "17팀",
+            "team_name_short": "17",
+            "team_info": "Far Away",
+            "pref1": "화 19",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 319,
+              "round_id": 114,
+              "team_id": 542,
+              "pref1_day": 1,
+              "pref1_hour": 19,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 1,
+              "assigned_hour": 19,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:02:14.976262+00:00",
+              "teams": {
+                "info": "Far Away",
+                "name": "17팀"
+              }
+            }
+          },
+          {
+            "id": 320,
+            "submitted_at": "2026-12-28T04:02:46.483409+00:00",
+            "team_name": "13팀",
+            "team_name_short": "13",
+            "team_info": "습관",
+            "pref1": "토 11",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 320,
+              "round_id": 114,
+              "team_id": 538,
+              "pref1_day": 5,
+              "pref1_hour": 11,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 5,
+              "assigned_hour": 11,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:02:46.483409+00:00",
+              "teams": {
+                "info": "습관",
+                "name": "13팀"
+              }
+            }
+          },
+          {
+            "id": 321,
+            "submitted_at": "2026-12-28T04:04:03.142792+00:00",
+            "team_name": "20팀",
+            "team_name_short": "20",
+            "team_info": "Huf",
+            "pref1": "금 20",
+            "pref2": "금 21",
+            "pref3": "토 22",
+            "raw": {
+              "id": 321,
+              "round_id": 114,
+              "team_id": 545,
+              "pref1_day": 4,
+              "pref1_hour": 20,
+              "pref2_day": 4,
+              "pref2_hour": 21,
+              "pref3_day": 5,
+              "pref3_hour": 22,
+              "assigned_day": 4,
+              "assigned_hour": 20,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:04:03.142792+00:00",
+              "teams": {
+                "info": "Huf",
+                "name": "20팀"
+              }
+            }
+          },
+          {
+            "id": 322,
+            "submitted_at": "2026-12-28T04:06:02.25226+00:00",
+            "team_name": "30팀",
+            "team_name_short": "30",
+            "team_info": "Eyes Closed",
+            "pref1": "수 19",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 322,
+              "round_id": 114,
+              "team_id": 555,
+              "pref1_day": 2,
+              "pref1_hour": 19,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 2,
+              "assigned_hour": 19,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:06:02.25226+00:00",
+              "teams": {
+                "info": "Eyes Closed",
+                "name": "30팀"
+              }
+            }
+          },
+          {
+            "id": 323,
+            "submitted_at": "2026-12-28T04:06:23.597707+00:00",
+            "team_name": "8팀",
+            "team_name_short": "8",
+            "team_info": "영원은 그렇듯",
+            "pref1": "일 20",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 323,
+              "round_id": 114,
+              "team_id": 533,
+              "pref1_day": 6,
+              "pref1_hour": 20,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": null,
+              "assigned_hour": null,
+              "assigned_pref": null,
+              "submitted_at": "2026-12-28T04:06:23.597707+00:00",
+              "teams": {
+                "info": "영원은 그렇듯",
+                "name": "8팀"
+              }
+            }
+          },
+          {
+            "id": 324,
+            "submitted_at": "2026-12-28T04:06:46.28482+00:00",
+            "team_name": "19팀",
+            "team_name_short": "19",
+            "team_info": "초록",
+            "pref1": "일 19",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 324,
+              "round_id": 114,
+              "team_id": 544,
+              "pref1_day": 6,
+              "pref1_hour": 19,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 6,
+              "assigned_hour": 19,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:06:46.28482+00:00",
+              "teams": {
+                "info": "초록",
+                "name": "19팀"
+              }
+            }
+          },
+          {
+            "id": 325,
+            "submitted_at": "2026-12-28T04:07:23.538257+00:00",
+            "team_name": "8팀",
+            "team_name_short": "8",
+            "team_info": "영원은 그렇듯",
+            "pref1": "일 20",
+            "pref2": "일 17",
+            "pref3": "일 18",
+            "raw": {
+              "id": 325,
+              "round_id": 114,
+              "team_id": 533,
+              "pref1_day": 6,
+              "pref1_hour": 20,
+              "pref2_day": 6,
+              "pref2_hour": 17,
+              "pref3_day": 6,
+              "pref3_hour": 18,
+              "assigned_day": 6,
+              "assigned_hour": 20,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:07:23.538257+00:00",
+              "teams": {
+                "info": "영원은 그렇듯",
+                "name": "8팀"
+              }
+            }
+          },
+          {
+            "id": 326,
+            "submitted_at": "2026-12-28T04:10:37.163807+00:00",
+            "team_name": "12팀",
+            "team_name_short": "12",
+            "team_info": "변해가네",
+            "pref1": "토 17",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 326,
+              "round_id": 114,
+              "team_id": 537,
+              "pref1_day": 5,
+              "pref1_hour": 17,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 5,
+              "assigned_hour": 17,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:10:37.163807+00:00",
+              "teams": {
+                "info": "변해가네",
+                "name": "12팀"
+              }
+            }
+          },
+          {
+            "id": 327,
+            "submitted_at": "2026-12-28T04:26:20.443427+00:00",
+            "team_name": "3팀",
+            "team_name_short": "3",
+            "team_info": "Seventh#9",
+            "pref1": "금 21",
+            "pref2": "—",
+            "pref3": "—",
+            "raw": {
+              "id": 327,
+              "round_id": 114,
+              "team_id": 528,
+              "pref1_day": 4,
+              "pref1_hour": 21,
+              "pref2_day": null,
+              "pref2_hour": null,
+              "pref3_day": null,
+              "pref3_hour": null,
+              "assigned_day": 4,
+              "assigned_hour": 21,
+              "assigned_pref": 1,
+              "submitted_at": "2026-12-28T04:26:20.443427+00:00",
+              "teams": {
+                "info": "Seventh#9",
+                "name": "3팀"
+              }
+            }
+          }
+        ],
+        "raw": {
+          "id": 114,
+          "season": "겨울방학",
+          "status": "finished",
+          "open_at": "2026-12-28T04:00:00+00:00",
+          "close_at": null,
+          "draft_approved": true,
+          "created_at": "2026-12-26T13:02:45.694657+00:00"
         }
       }
     ]
